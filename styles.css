@@ -1,0 +1,104 @@
+/* Two-column Flexbox layout */
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+
+/* Left side takes 7 parts of the screen width */
+
+.mainContainer {
+    min-height: 200px;
+    flex-grow: 7;
+    padding: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+
+/* Right side (cart) takes 5 parts of the screen width */
+
+.asideContainer {
+    min-height: 200px;
+    flex-grow: 7;
+    padding: 16px;
+    font-size: 18px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+
+/* Individual product box on the left */
+
+.productCard {
+    border: 2px solid #333;
+    border-radius: 8px;
+    width: 200px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: white;
+}
+
+.productTitle {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.productPrice {
+    font-size: 16px;
+    color: rgb(25, 138, 25);
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+
+/* "Add to Cart" button */
+
+.addButton {
+    padding: 8px 12px;
+    font-size: 15px;
+    cursor: pointer;
+    background-color: rgb(25, 138, 25);
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+.addButton:hover {
+    background-color: orange;
+}
+
+
+/* Each row inside the Shopping Cart on the right */
+
+.cartItemRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+
+/* + and - quantity buttons */
+
+.qtyButton {
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+.totalRow {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 12px;
+}

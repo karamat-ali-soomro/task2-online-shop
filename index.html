@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shop</title>
+    <!-- Load our JavaScript file as a module, just like lesson_theater -->
+    <script type="module" src="./index.js"></script>
+    <!-- Link our CSS stylesheet -->
+    <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+    <h1>Online Shop</h1>
+
+    <!-- Main two-column container (Left = Products, Right = Cart) -->
+    <div class="container">
+
+        <!-- Left side: JavaScript will put the 6 product cards inside here -->
+        <main id="mainContainer" class="mainContainer">
+        </main>
+
+        <!-- Right side: Shopping Cart showing selected items and total price -->
+        <aside class="asideContainer">
+            <h2>Shopping Cart</h2>
+
+            <!-- List of selected products with + and - buttons goes here -->
+            <div id="selectedProductsElement">
+                Cart is empty
+            </div>
+
+            <hr>
+            <!-- draw a horizontal line -->
+
+            <!-- Total sum of all selected products -->
+            <div class="totalRow">
+                <span>Total: </span>
+                <span id="totalElement">₽0</span>
+                <!-- small inline text container for Total price in Russian Rubles -->
+            </div>
+        </aside>
+
+    </div>
+</body>
+
+</html>

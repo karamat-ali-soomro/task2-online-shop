@@ -1,0 +1,12 @@
+{
+    "name": "task2_shop",
+    "version": "1.0.0",
+    "description": "Task 2: Online shop with cart using Vite",
+    "license": "MIT",
+    "scripts": {
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "vite": "^6.0.0"
+    }
+}
